@@ -1,0 +1,99 @@
+body{
+font-family: Arial;
+margin:0;
+text-align:center;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#1b5e20;
+color:white;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* HERO */
+
+.hero{
+background-image:url("images/lawn1.jpg");
+background-size:cover;
+background-position:center;
+height:450px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-shadow:2px 2px 6px rgba(0,0,0,0.6);
+}
+
+/* BUTTON */
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#1b5e20;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+}
+
+.btn:hover{
+background:#1b5e20;
+color:white;
+}
+
+/* SERVICES */
+
+.services{
+padding:70px 20px;
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.service-box{
+background:#f4f4f4;
+padding:20px;
+margin:15px;
+width:300px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ABOUT */
+
+.about{
+padding:70px 20px;
+background:#f9f9f9;
+}
+
+/* CONTACT */
+
+.contact{
+padding:70px 20px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+}
+
